@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARBOR - Grow smarter, not Harder</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+margin:0;
+font-family:'Poppins',sans-serif;
+background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+background-size:cover;
+background-attachment:fixed;
+color:white;
+}
+
+header {
+text-align:center;
+padding:40px 20px;
+}
+
+header h1 {
+font-size:40px;
+margin:0;
+}
+
+header p {
+font-size:18px;
+margin-top:10px;
+}
+
+nav {
+background:rgba(0,0,0,0.6);
+text-align:center;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a {
+color:white;
+margin:0 20px;
+text-decoration:none;
+font-weight:500;
+cursor:pointer;
+}
+
+section {
+padding:60px 20px;
+text-align:center;
+}
+
+.container {
+max-width:1100px;
+margin:auto;
+}
+
+.product-grid {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.product {
+background:rgba(255,255,255,0.95);
+color:black;
+padding:25px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+.product h3 {
+margin-top:0;
+}
+
+.price {
+font-size:20px;
+font-weight:bold;
+margin:10px 0;
+color:#2e7d32;
+}
+
+button {
+padding:12px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+color:white;
+}
+
+.buy { background:#ff5722; }
+.pre { background:#ff9800; }
+.soon { background:#757575; }
+
+footer {
+background:rgba(0,0,0,0.7);
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+<h1>🌿 ARBOR</h1>
+<p><b>Grow smarter, not Harder</b></p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#how">How It Works</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="how">
+<div class="container">
+<h2>How It Works</h2>
+<p><b>AQUAMATE</b> – Fully Automatic system. No human needed. Waters plants automatically using smart sensors.</p>
+<p><b>DRIPMATE</b> – Manual system. Controlled using mobile app.</p>
+<p><b>AQUAFUSION</b> – Combination of both machines. Has 2 modes: Auto & Manual. Also controllable by mobile app.</p>
+</div>
+</section>
+
+<section id="products">
+<div class="container">
+<h2>Our Products</h2>
+
+<div class="product-grid">
+
+<div class="product">
+<h3>AQUAMATE</h3>
+<p>Fully automatic watering system.</p>
+<div class="price">₹4000</div>
+<button class="buy" onclick="window.open('https://chat.whatsapp.com/JX7yLeJrWVIFJchSwqfxd3')">BUY NOW</button>
+</div>
+
+<div class="product">
+<h3>DRIPMATE</h3>
+<p>Manual system controlled by mobile app.</p>
+<div class="price">₹6000</div>
+<button class="pre" onclick="window.open('https://chat.whatsapp.com/GnyKDOR502e3VvpzugxTJ0')">PRE-BOOK</button>
+</div>
+
+<div class="product">
+<h3>AQUAFUSION</h3>
+<p>Auto + Manual modes. App controllable.</p>
+<div class="price">₹9000</div>
+<button class="soon" onclick="alert('Coming Soon!')">COMING SOON</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2>Contact Us</h2>
+<p><b>Customer Care</b></p>
+<button class="buy" onclick="window.open('https://chat.whatsapp.com/F8xUcT76oYWGgluyp9DN3G')">Chat with Customer Care</button>
+</div>
+</section>
+
+<footer>
+© 2026 ARBOR | Grow smarter, not Harder
+</footer>
+
+</body>
+</html>
